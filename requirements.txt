@@ -1,0 +1,5 @@
+numpy==2.5.3
+pandas==3.0.6
+pymc==6.3.2
+pytensor==3.3.3
+scipy==1.18.1

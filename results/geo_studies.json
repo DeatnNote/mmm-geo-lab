@@ -1,0 +1,116 @@
+{
+  "true_lift": 119.0715981926952,
+  "reps": 400,
+  "studies": {
+    "randomized_true_lift": {
+      "n_reps": 400,
+      "true_lift": 119.0715981926952,
+      "design": "randomized",
+      "trend_confound": 0.0,
+      "estimators": {
+        "naive": {
+          "mean_estimate": 122.28096666871676,
+          "bias": 3.2093684760215524,
+          "rmse": 121.03291253508145
+        },
+        "did": {
+          "mean_estimate": 124.89301000941478,
+          "bias": 5.821411816719575,
+          "rmse": 71.37542974858847,
+          "ci95_coverage": 0.93,
+          "rejection_rate_5pct": 0.415
+        },
+        "did_trends": {
+          "mean_estimate": 118.9919273320716,
+          "bias": -0.07967086062360806,
+          "rmse": 71.78739518827219,
+          "ci95_coverage": 0.94,
+          "rejection_rate_5pct": 0.395
+        },
+        "synth": {
+          "mean_estimate": 126.93212026072038,
+          "bias": 7.860522068025176,
+          "rmse": 98.61277488889213
+        }
+      }
+    },
+    "randomized_null": {
+      "n_reps": 400,
+      "true_lift": 0.0,
+      "design": "randomized",
+      "trend_confound": 0.0,
+      "estimators": {
+        "naive": {
+          "mean_estimate": 3.2093684760215035,
+          "bias": 3.2093684760215035,
+          "rmse": 121.03291253508142
+        },
+        "did": {
+          "mean_estimate": 5.821411816719564,
+          "bias": 5.821411816719564,
+          "rmse": 71.37542974858849,
+          "ci95_coverage": 0.93,
+          "rejection_rate_5pct": 0.07
+        },
+        "did_trends": {
+          "mean_estimate": -0.07967086062360551,
+          "bias": -0.07967086062360551,
+          "rmse": 71.78739518827219,
+          "ci95_coverage": 0.94,
+          "rejection_rate_5pct": 0.06
+        },
+        "synth": {
+          "mean_estimate": 7.86052206802514,
+          "bias": 7.86052206802514,
+          "rmse": 98.61277488889213
+        }
+      }
+    },
+    "largest_markets_confounded_trends": {
+      "n_reps": 400,
+      "true_lift": 119.0715981926952,
+      "design": "largest",
+      "trend_confound": 0.04,
+      "estimators": {
+        "naive": {
+          "mean_estimate": 708.4730477120762,
+          "bias": 589.401449519381,
+          "rmse": 603.8578115509528
+        },
+        "did": {
+          "mean_estimate": 529.6966728212865,
+          "bias": 410.6250746285913,
+          "rmse": 419.0604856226226,
+          "ci95_coverage": 0.0,
+          "rejection_rate_5pct": 1.0
+        },
+        "did_trends": {
+          "mean_estimate": 115.26897926140056,
+          "bias": -3.8026189312946457,
+          "rmse": 91.75776054648681,
+          "ci95_coverage": 0.915,
+          "rejection_rate_5pct": 0.31
+        },
+        "synth": {
+          "mean_estimate": 360.4017820819834,
+          "bias": 241.3301838892882,
+          "rmse": 272.06983114339783
+        }
+      }
+    }
+  },
+  "power_by_measure_weeks": {
+    "4": {
+      "did": 0.415,
+      "did_trends": 0.395
+    },
+    "8": {
+      "did": 0.4975,
+      "did_trends": 0.4
+    },
+    "12": {
+      "did": 0.53,
+      "did_trends": 0.42
+    }
+  }
+}
